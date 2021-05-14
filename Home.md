@@ -2,6 +2,8 @@ Documentation
 
 This is a student assignment for course TU984 in TUD.
 
+The Link to the Youtube Video: [https://youtu.be/WI0qYnSp6zA](https://youtu.be/WI0qYnSp6zA)
+
 What our assignment does:
 
 Our Audio Visualiser has two parts to it:
