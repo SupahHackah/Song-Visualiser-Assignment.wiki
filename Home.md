@@ -1,5 +1,7 @@
 Documentation
 
+This is a student assignment for course TU984 in TUD.
+
 What our assignment does:
 
 Our Audio Visualiser has two parts to it:
