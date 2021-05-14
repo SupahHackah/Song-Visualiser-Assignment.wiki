@@ -11,6 +11,26 @@ How to use it:
 
 Number 1 and 2 control what is shown and Space controls the play / pause of the Visualiser.
 
+We have a number of songs as well that can be changed, but it has to be done manually in the code.
+
+PS. Temptations works the best for the assignment, but the rest can be used as well.
+
+-Dancin
+-Everybody Circulation
+-Fallin
+-GoFurselfBB
+-Mr Watson
+-Onegai Muscle
+-Pill
+-ponponshit
+-Rickroll
+-Run
+-Shiawase
+-SilentSolitude
+-SurfaceBB
+-Temptations
+-XU
+
 We are proud of the waves being created continuously, of the cubes moving like they hold life and of the way they both work so well hand in hand together while both managing to respond to sound so well.
 
 What each team member did:
